@@ -16,7 +16,8 @@ I'm a backend & full-stack engineer in Karachi, currently a Software Engineer at
 I started as a .NET intern in December 2024 and have since shipped production work in **.NET Core**, **NestJS** and now **Java Spring Boot**. I get a weird kind of satisfaction when a slow API becomes fast.
 
 **Now**
-- Building Oracle Banking Digital Experience (OBDX) features in Java Spring Boot for one of Pakistan's leading banks.
+- Building Oracle Banking Digital Experience (OBDX) features in Java Spring Boot for one of Pakistan's leading banks: 25 integration APIs so far, and push notifications with deep links for its mobile app.
+- Getting [Ambaar](https://dev-folio-x.vercel.app/work/ambaar), my inventory and invoicing app for wholesalers, ready for its first clients.
 - Keeping [TrackWise](https://track-wise2.vercel.app/), my final-year project, running for its beta users.
 
 ---
@@ -40,30 +41,44 @@ Every project has a short write-up (problem, what I did, result) on **[my portfo
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/Muhammad-Taqi-Dev/TrackWise">TrackWise</a></b><br />
-      <sub>Personal finance app with ML · final-year project, team of 3</sub><br /><br />
-      I led the backend and ML: a 56-endpoint NestJS + PostgreSQL API and a Flask ML service on Hugging Face. <b>88%</b> accuracy categorising transactions, <b>0.87</b> AUC-ROC on anomaly detection, Prophet forecasts.<br /><br />
-      <a href="https://track-wise2.vercel.app/">Live</a> · <a href="https://dev-folio-x.vercel.app/work/trackwise">Case study</a>
+      <b><a href="https://dev-folio-x.vercel.app/work/ambaar">Ambaar</a></b><br />
+      <sub>Inventory, invoicing and credit for wholesalers · own product</sub><br /><br />
+      A multi-tenant SaaS in TypeScript: React, a Hono API on Cloudflare Workers, Postgres on Neon. Stock is an append-only ledger, money is integer paisa, and the whole UI works in English and right-to-left Urdu. Runs on free plans, with CI checks and automatic rollback on every deploy.<br /><br />
+      <a href="https://ambaar.ambaar-api.workers.dev">Live demo</a> · <a href="https://dev-folio-x.vercel.app/work/ambaar">Case study</a> · <sub>code private</sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/Muhammad-Taqi-Dev/DevFolioX">DevFolioX</a></b><br />
-      <sub>My portfolio · Next.js 15, TypeScript, Tailwind</sub><br /><br />
-      Statically generated case-study pages with their own metadata and share images, structured data, and a contact API with input validation, escaping and rate limiting.<br /><br />
-      <a href="https://dev-folio-x.vercel.app">Live</a> · <a href="https://github.com/Muhammad-Taqi-Dev/DevFolioX">Code</a>
+      <b><a href="https://github.com/Muhammad-Taqi-Dev/TrackWise">TrackWise</a></b><br />
+      <sub>Personal finance app with ML · final-year project, team of 3</sub><br /><br />
+      I led the backend and ML: a 56-endpoint NestJS + PostgreSQL API and a FastAPI inference service on Hugging Face. <b>88%</b> accuracy categorising transactions, <b>0.87</b> AUC-ROC on anomaly detection, Prophet forecasts.<br /><br />
+      <a href="https://track-wise2.vercel.app/">Live</a> · <a href="https://dev-folio-x.vercel.app/work/trackwise">Case study</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <b><a href="https://github.com/Muhammad-Taqi-Dev/CourseFlow">CourseFlow</a></b><br />
       <sub>University timetable generator · Flask, SQLite</sub><br /><br />
-      Greedy and Backtracking schedulers with conflict detection, plus an admin dashboard to compare how each algorithm performs.<br /><br />
+      Finds clashes in a student's course selection, then resolves them two ways (Greedy and Backtracking) and shows the results side by side.<br /><br />
       <a href="https://dev-folio-x.vercel.app/work/courseflow">Case study</a>
     </td>
     <td width="50%" valign="top">
       <b><a href="https://github.com/Muhammad-Taqi-Dev/mini-compiler-python">Mini Compiler</a></b><br />
       <sub>Compiler for a small C-like language · Python</sub><br /><br />
-      Written from scratch: lexer, recursive-descent parser, semantic checker with scoped symbol tables, and a stack-based IR emitter.<br /><br />
+      Written from scratch: lexer, recursive-descent parser, semantic checks and a stack-based IR emitter, with if/else and while loops compiled to labels and jumps.<br /><br />
       <a href="https://dev-folio-x.vercel.app/work/mini-compiler">Case study</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://dev-folio-x.vercel.app/work/landed">Landed</a></b><br />
+      <sub>Job search tracker · Next.js 16, Supabase Postgres, PWA</sub><br /><br />
+      A personal tool built around "what should I do today?": due follow-ups, upcoming interviews, and an apply-next queue, with optimistic saves and a drag-and-drop pipeline.<br /><br />
+      <a href="https://dev-folio-x.vercel.app/work/landed">Case study</a> · <sub>private tool</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Muhammad-Taqi-Dev/DevFolioX">DevFolioX</a></b><br />
+      <sub>My portfolio · Next.js 15, TypeScript, Tailwind</sub><br /><br />
+      Statically generated case studies with screen catalogues, their own metadata and share images, and a contact API with validation, escaping and rate limiting.<br /><br />
+      <a href="https://dev-folio-x.vercel.app">Live</a> · <a href="https://github.com/Muhammad-Taqi-Dev/DevFolioX">Code</a>
     </td>
   </tr>
 </table>
@@ -74,11 +89,11 @@ Every project has a short write-up (problem, what I did, result) on **[my portfo
 
 | | |
 |---|---|
-| **Backend** | .NET Core / C# · NestJS / TypeScript · Java / Spring Boot · Flask |
+| **Backend** | .NET Core / C# · NestJS / TypeScript · Java / Spring Boot · Hono · FastAPI · Flask |
 | **Data** | PostgreSQL · PostGIS · Oracle · Redis · MySQL |
-| **Infra** | Docker · Azure (Functions, Queue Storage, Blob) · AWS S3 · Jenkins · GitHub Actions |
+| **Infra** | Docker · Azure (Functions, Queue Storage, Blob) · Cloudflare Workers · AWS S3 · Jenkins · GitHub Actions |
 | **Patterns** | REST · gRPC · microservices · CQRS · event-driven pipelines · JWT / OAuth2 / RBAC |
-| **Frontend** | Next.js · Angular |
+| **Frontend** | Next.js · React · Angular |
 
 <details>
 <summary><b>Experience</b></summary>
